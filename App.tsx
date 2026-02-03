@@ -8,7 +8,7 @@ export default function App() {
   const [stage, setStage] = useState<AppStage>(AppStage.INTRO);
 
   return (
-    <div className="min-h-screen w-full heart-bg overflow-hidden relative">
+    <div className="min-h-[100dvh] w-full heart-bg overflow-hidden relative">
       {/* Background overlay for tint */}
       <div className="absolute inset-0 bg-pink-100/30 pointer-events-none z-0"></div>
 

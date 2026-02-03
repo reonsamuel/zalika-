@@ -47,7 +47,7 @@ const Success: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen p-6 text-center z-10 relative">
+    <div className="flex flex-col items-center justify-center min-h-[100dvh] p-6 text-center z-10 relative">
       <div className="bg-white/80 backdrop-blur-md p-8 rounded-3xl shadow-2xl max-w-2xl border-4 border-pink-300">
         <h1 className="text-4xl md:text-6xl font-bold text-pink-600 mb-6 animate-bounce">
           YAY! She said YES! 💍

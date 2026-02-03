@@ -8,7 +8,7 @@ interface WelcomeProps {
 
 const Welcome: React.FC<WelcomeProps> = ({ setStage }) => {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen text-center p-4">
+    <div className="flex flex-col items-center justify-center min-h-[100dvh] text-center p-4">
       <div className="animate-float mb-8">
         <Heart className="text-red-500 fill-red-500 w-32 h-32 drop-shadow-xl" />
       </div>
